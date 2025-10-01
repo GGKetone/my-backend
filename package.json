@@ -1,5 +1,6 @@
 {
   "dependencies": {
+    "@slack/web-api": "^7.10.0",
     "express": "^5.1.0"
   }
 }
